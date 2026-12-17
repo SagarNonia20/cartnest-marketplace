@@ -88,12 +88,12 @@ export async function seedDatabase({ silent = false } = {}) {
 
   const buyerUser = await prisma.user.upsert({
     where: { email: 'buyer@cartnest.in' },
-    update: {},
+    update: { fullName: 'Sagar' },
     create: {
       email: 'buyer@cartnest.in',
       phone: '+919876543210',
       passwordHash: hashPassword('Buyer@123'),
-      fullName: 'Aarav Sharma',
+      fullName: 'Sagar',
       role: 'BUYER',
       isVerified: true,
       deliveryPinCode: '560100',
@@ -129,7 +129,7 @@ export async function seedDatabase({ silent = false } = {}) {
     buyerAddress = await prisma.address.create({
       data: {
         userId: buyerUser.id,
-        fullName: 'Aarav Sharma',
+        fullName: 'Sagar',
         mobile: '+919876543210',
         pinCode: '560100',
         line1: 'Flat 402, Skylark Residency, 14th Main',
@@ -717,7 +717,7 @@ export async function seedDatabase({ silent = false } = {}) {
         userId: buyerUser.id,
         name: 'Festival & Tech Upgrade List',
         privacy: 'SHARED',
-        shareSlug: 'aarav-festival-tech'
+        shareSlug: 'sagar-festival-tech'
       }
     });
     if (seededProductIds['astraphone-nova-5g']) {
@@ -818,7 +818,7 @@ export async function seedDatabase({ silent = false } = {}) {
       data: [
         { subOrderId: sub.id, status: 'PLACED', location: 'Bengaluru', description: 'Order confirmed and routed to Dakshin Tech Retail', eventTime: new Date(Date.now() - 5 * 86400000) },
         { subOrderId: sub.id, status: 'SHIPPED', location: 'Bengaluru Hub', description: 'Dispatched via CartNest Express', eventTime: new Date(Date.now() - 4 * 86400000) },
-        { subOrderId: sub.id, status: 'DELIVERED', location: 'Electronic City, Bengaluru', description: 'Delivered to Aarav Sharma', eventTime: new Date(Date.now() - 3 * 86400000) }
+        { subOrderId: sub.id, status: 'DELIVERED', location: 'Electronic City, Bengaluru', description: 'Delivered to Sagar', eventTime: new Date(Date.now() - 3 * 86400000) }
       ]
     });
 
