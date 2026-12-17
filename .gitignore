@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+dist/
+dist-ssr/
+build/
+coverage/
+.pgdata/
+playwright-report/
+test-results/
+apps/api/storage/uploads/
+
+# Environment Variables
+.env
+.env*.local
+*.env
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+

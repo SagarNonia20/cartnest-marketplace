@@ -1,0 +1,214 @@
+:root {
+  --cn-header-bg: #131921;
+  --cn-header-sub: #232f3e;
+  --cn-accent-orange: #ff9900;
+  --cn-accent-gold: #ffd814;
+  --cn-accent-gold-hover: #f7ca00;
+  --cn-buy-now: #ffa41c;
+  --cn-buy-now-hover: #fa8900;
+  --cn-link-blue: #007185;
+  --cn-link-hover: #c7511f;
+  --cn-success: #007600;
+  --cn-crimson: #cc0c39;
+  --cn-page-bg: #eaeded;
+  --cn-card-bg: #ffffff;
+  --cn-border: #d5d9d9;
+  --cn-text: #0f1111;
+  --cn-muted: #565959;
+  --cn-radius: 8px;
+  --cn-shadow-sm: 0 1px 3px rgba(15, 17, 17, 0.08);
+  --cn-shadow-md: 0 4px 14px rgba(15, 17, 17, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', Arial, sans-serif;
+  background-color: var(--cn-page-bg);
+  color: var(--cn-text);
+  line-height: 1.4;
+  font-size: 14px;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+a {
+  color: var(--cn-link-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--cn-link-hover);
+  text-decoration: underline;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #008296;
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.cn-container {
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+.cn-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.cn-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.cn-btn-primary {
+  background: var(--cn-accent-gold);
+  border-color: #fcd200;
+  color: var(--cn-text);
+}
+
+.cn-btn-primary:hover:not(:disabled) {
+  background: var(--cn-accent-gold-hover);
+  text-decoration: none;
+}
+
+.cn-btn-buy {
+  background: var(--cn-buy-now);
+  border-color: #ff8f00;
+  color: var(--cn-text);
+}
+
+.cn-btn-buy:hover:not(:disabled) {
+  background: var(--cn-buy-now-hover);
+  text-decoration: none;
+}
+
+.cn-btn-secondary {
+  background: #ffffff;
+  border-color: var(--cn-border);
+  color: var(--cn-text);
+  box-shadow: 0 2px 5px rgba(213, 217, 217, 0.5);
+}
+
+.cn-btn-secondary:hover:not(:disabled) {
+  background: #f7fafa;
+  text-decoration: none;
+}
+
+.cn-btn-dark {
+  background: var(--cn-header-sub);
+  color: #ffffff;
+}
+
+.cn-badge-deal {
+  display: inline-block;
+  background: var(--cn-crimson);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.cn-card {
+  background: var(--cn-card-bg);
+  border: 1px solid #e3e6e6;
+  border-radius: var(--cn-radius);
+  padding: 16px;
+}
+
+.cn-price-main {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--cn-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.cn-price-mrp {
+  color: var(--cn-muted);
+  text-decoration: line-through;
+  font-size: 12px;
+}
+
+.cn-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.cn-page-shell {
+  min-height: calc(100vh - 280px);
+  padding-bottom: 64px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.cn-split-sidebar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .cn-split-sidebar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .cn-page-shell {
+    padding-bottom: 84px;
+  }
+}

@@ -1,0 +1,806 @@
+[
+  {
+    "path": "/media/products/astraphone-nova-5g.svg",
+    "productSlug": "astraphone-nova-5g",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/veloce-x12-pro-5g.svg",
+    "productSlug": "veloce-x12-pro-5g",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/bharattech-pulse-5g.svg",
+    "productSlug": "bharattech-pulse-5g",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/lumina-s9-lite.svg",
+    "productSlug": "lumina-s9-lite",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/zenith-pad-tab-a11.svg",
+    "productSlug": "zenith-pad-tab-a11",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/auraflip-fold-5g.svg",
+    "productSlug": "auraflip-fold-5g",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/kisansmart-rugged-4g.svg",
+    "productSlug": "kisansmart-rugged-4g",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/aerobook-pro-14.svg",
+    "productSlug": "aerobook-pro-14",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/vertex-gaming-tower-rtx.svg",
+    "productSlug": "vertex-gaming-tower-rtx",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/pixelview-27-qhd-monitor.svg",
+    "productSlug": "pixelview-27-qhd-monitor",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/keycraft-mech-keyboard.svg",
+    "productSlug": "keycraft-mech-keyboard",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/swiftdrive-1tb-nvme.svg",
+    "productSlug": "swiftdrive-1tb-nvme",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/ergolift-laptop-stand.svg",
+    "productSlug": "ergolift-laptop-stand",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/sonicwave-studio-wired-earphones.svg",
+    "productSlug": "sonicwave-studio-wired-earphones",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/sonicwave-anc-headphones.svg",
+    "productSlug": "sonicwave-anc-headphones",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/pulsebuds-tws-pro.svg",
+    "productSlug": "pulsebuds-tws-pro",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/visioncast-43-qled-tv.svg",
+    "productSlug": "visioncast-43-qled-tv",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/chronofit-amoled-watch.svg",
+    "productSlug": "chronofit-amoled-watch",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/boombar-120w-soundbar.svg",
+    "productSlug": "boombar-120w-soundbar",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/voltcore-20000-powerbank.svg",
+    "productSlug": "voltcore-20000-powerbank",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/frostguard-320l-fridge.svg",
+    "productSlug": "frostguard-320l-fridge",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/spinclean-8kg-washer.svg",
+    "productSlug": "spinclean-8kg-washer",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/breezecool-15ton-ac.svg",
+    "productSlug": "breezecool-15ton-ac",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/suryachef-750w-mixer.svg",
+    "productSlug": "suryachef-750w-mixer",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/puremist-hepa-purifier.svg",
+    "productSlug": "puremist-hepa-purifier",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/quickheat-28l-microwave.svg",
+    "productSlug": "quickheat-28l-microwave",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/indiweave-linen-kurta.svg",
+    "productSlug": "indiweave-linen-kurta",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/deccan-denim-jeans.svg",
+    "productSlug": "deccan-denim-jeans",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/vanya-handloom-saree.svg",
+    "productSlug": "vanya-handloom-saree",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/urbanstride-polo-tee.svg",
+    "productSlug": "urbanstride-polo-tee",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/monsoonshield-windcheater.svg",
+    "productSlug": "monsoonshield-windcheater",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/kora-silk-nehru-jacket.svg",
+    "productSlug": "kora-silk-nehru-jacket",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/aether-dryfit-tracks.svg",
+    "productSlug": "aether-dryfit-tracks",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/stridemax-carbon-runners.svg",
+    "productSlug": "stridemax-carbon-runners",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/jaipurcraft-kolhapuri.svg",
+    "productSlug": "jaipurcraft-kolhapuri",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/trailblaze-trek-boots.svg",
+    "productSlug": "trailblaze-trek-boots",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/cloudwalk-loafers.svg",
+    "productSlug": "cloudwalk-loafers",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/courtclassic-sneakers.svg",
+    "productSlug": "courtclassic-sneakers",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/metroformal-oxford.svg",
+    "productSlug": "metroformal-oxford",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/vedaglow-kumkumadi-serum.svg",
+    "productSlug": "vedaglow-kumkumadi-serum",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/botanica-ricewater-shampoo.svg",
+    "productSlug": "botanica-ricewater-shampoo",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/sunshield-spf50-gel.svg",
+    "productSlug": "sunshield-spf50-gel",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/silktint-matte-lipsticks.svg",
+    "productSlug": "silktint-matte-lipsticks",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/charcoaldetox-facewash.svg",
+    "productSlug": "charcoaldetox-facewash",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/arganmist-beard-oil.svg",
+    "productSlug": "arganmist-beard-oil",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/lohacast-castiron-kadai.svg",
+    "productSlug": "lohacast-castiron-kadai",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/borosilpure-glass-set.svg",
+    "productSlug": "borosilpure-glass-set",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/jaipurprints-bedsheet.svg",
+    "productSlug": "jaipurprints-bedsheet",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/aromapress-french-press.svg",
+    "productSlug": "aromapress-french-press",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/coppercraft-water-bottle.svg",
+    "productSlug": "coppercraft-water-bottle",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/chefedge-triply-frypan.svg",
+    "productSlug": "chefedge-triply-frypan",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/vastuglow-brass-urli.svg",
+    "productSlug": "vastuglow-brass-urli",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/teakwood-sheesham-dining.svg",
+    "productSlug": "teakwood-sheesham-dining",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/spinecare-ergonomic-chair.svg",
+    "productSlug": "spinecare-ergonomic-chair",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/cozynest-bookshelf.svg",
+    "productSlug": "cozynest-bookshelf",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/malabar-cane-lounge.svg",
+    "productSlug": "malabar-cane-lounge",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/sleepwell-ortho-mattress.svg",
+    "productSlug": "sleepwell-ortho-mattress",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/foldsmart-study-desk.svg",
+    "productSlug": "foldsmart-study-desk",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/royalgrain-basmati-5kg.svg",
+    "productSlug": "royalgrain-basmati-5kg",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/nilgiri-assam-tea-500g.svg",
+    "productSlug": "nilgiri-assam-tea-500g",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/kacchighani-mustard-oil.svg",
+    "productSlug": "kacchighani-mustard-oil",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/kashmirvalley-almonds.svg",
+    "productSlug": "kashmirvalley-almonds",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/malabarspice-turmeric-combo.svg",
+    "productSlug": "malabarspice-turmeric-combo",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/coorgroast-arabica-coffee.svg",
+    "productSlug": "coorgroast-arabica-coffee",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/milletbowl-ragi-granola.svg",
+    "productSlug": "milletbowl-ragi-granola",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/architecture-indian-commerce.svg",
+    "productSlug": "architecture-indian-commerce",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/modern-fullstack-js-patterns.svg",
+    "productSlug": "modern-fullstack-js-patterns",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/monsoon-tales-anthology.svg",
+    "productSlug": "monsoon-tales-anthology",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/competitive-aptitude-compendium.svg",
+    "productSlug": "competitive-aptitude-compendium",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/a5-dotted-sketch-notebook.svg",
+    "productSlug": "a5-dotted-sketch-notebook",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/spice-route-culinary-atlas.svg",
+    "productSlug": "spice-route-culinary-atlas",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/roboblocks-stem-kit.svg",
+    "productSlug": "roboblocks-stem-kit",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/channapatna-wooden-train.svg",
+    "productSlug": "channapatna-wooden-train",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/grandmaster-wooden-chess.svg",
+    "productSlug": "grandmaster-wooden-chess",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/skyglider-stunt-drone.svg",
+    "productSlug": "skyglider-stunt-drone",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/panchatantra-board-game.svg",
+    "productSlug": "panchatantra-board-game",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/artstudio-120-box.svg",
+    "productSlug": "artstudio-120-box",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/feathersoft-diapers-72.svg",
+    "productSlug": "feathersoft-diapers-72",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/saferide-compact-stroller.svg",
+    "productSlug": "saferide-compact-stroller",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/organic-muslin-swaddles.svg",
+    "productSlug": "organic-muslin-swaddles",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/bumblebee-silicone-feeding.svg",
+    "productSlug": "bumblebee-silicone-feeding",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/gentlecare-baby-lotion.svg",
+    "productSlug": "gentlecare-baby-lotion",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/dreamcradle-netted-bed.svg",
+    "productSlug": "dreamcradle-netted-bed",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/willowmaster-cricket-bat.svg",
+    "productSlug": "willowmaster-cricket-bat",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/aerosmash-badminton-racket.svg",
+    "productSlug": "aerosmash-badminton-racket",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/grippro-cork-yoga-mat.svg",
+    "productSlug": "grippro-cork-yoga-mat",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/ironflex-20kg-dumbbells.svg",
+    "productSlug": "ironflex-20kg-dumbbells",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/swiftspin-hybrid-cycle.svg",
+    "productSlug": "swiftspin-hybrid-cycle",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/hydraflask-sipper-1000.svg",
+    "productSlug": "hydraflask-sipper-1000",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/roadeye-dual-dashcam.svg",
+    "productSlug": "roadeye-dual-dashcam",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/torqueair-tyre-inflator.svg",
+    "productSlug": "torqueair-tyre-inflator",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/motoshield-isi-helmet.svg",
+    "productSlug": "motoshield-isi-helmet",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/shinewax-ceramic-kit.svg",
+    "productSlug": "shinewax-ceramic-kit",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/magmount-car-holder.svg",
+    "productSlug": "magmount-car-holder",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/rainclear-wiper-blades.svg",
+    "productSlug": "rainclear-wiper-blades",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/powertorque-18v-drill.svg",
+    "productSlug": "powertorque-18v-drill",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/boltcraft-46pc-socket.svg",
+    "productSlug": "boltcraft-46pc-socket",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/lasermeasure-40m-meter.svg",
+    "productSlug": "lasermeasure-40m-meter",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/safevolt-spike-guard.svg",
+    "productSlug": "safevolt-spike-guard",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/brightbeam-led-worklight.svg",
+    "productSlug": "brightbeam-led-worklight",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/foldstep-5step-ladder.svg",
+    "productSlug": "foldstep-5step-ladder",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/tailwag-dog-food-3kg.svg",
+    "productSlug": "tailwag-dog-food-3kg",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/purrfeast-cat-kibble-15kg.svg",
+    "productSlug": "purrfeast-cat-kibble-15kg",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/cozypaws-ortho-pet-bed.svg",
+    "productSlug": "cozypaws-ortho-pet-bed",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/clawplay-cat-scratcher.svg",
+    "productSlug": "clawplay-cat-scratcher",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/walksafe-dog-harness.svg",
+    "productSlug": "walksafe-dog-harness",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/freshcoat-pet-shampoo.svg",
+    "productSlug": "freshcoat-pet-shampoo",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/zaveri-silver-pendant.svg",
+    "productSlug": "zaveri-silver-pendant",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/chronoheritage-watch.svg",
+    "productSlug": "chronoheritage-watch",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/meenakari-kundan-jhumka.svg",
+    "productSlug": "meenakari-kundan-jhumka",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/pearlmist-bracelet.svg",
+    "productSlug": "pearlmist-bracelet",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/titaniumband-hybrid-watch.svg",
+    "productSlug": "titaniumband-hybrid-watch",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/velvetvault-jewellery-box.svg",
+    "productSlug": "velvetvault-jewellery-box",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/skyshell-65cm-trolley.svg",
+    "productSlug": "skyshell-65cm-trolley",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/nomadpack-35l-backpack.svg",
+    "productSlug": "nomadpack-35l-backpack",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/weekender-canvas-duffle.svg",
+    "productSlug": "weekender-canvas-duffle",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/packtidy-compression-cubes.svg",
+    "productSlug": "packtidy-compression-cubes",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/passportsafe-rfid-wallet.svg",
+    "productSlug": "passportsafe-rfid-wallet",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/cabinlites-55cm-spinner.svg",
+    "productSlug": "cabinlites-55cm-spinner",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/printjet-inktank-printer.svg",
+    "productSlug": "printjet-inktank-printer",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/paperflow-a4-copier-1000.svg",
+    "productSlug": "paperflow-a4-copier-1000",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/execdesk-mat-organiser.svg",
+    "productSlug": "execdesk-mat-organiser",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/sharpcut-paper-shredder.svg",
+    "productSlug": "sharpcut-paper-shredder",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/magboard-whiteboard-3x2.svg",
+    "productSlug": "magboard-whiteboard-3x2",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/products/lumilabel-thermal-printer.svg",
+    "productSlug": "lumilabel-thermal-printer",
+    "source": "CartNest Studio Generated Original SVG",
+    "license": "Original Asset (MIT/Project Owned)"
+  },
+  {
+    "path": "/media/banners/5g-smartphones-fest.svg",
+    "campaign": "5G Smartphones Fest",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  },
+  {
+    "path": "/media/banners/mega-electronics-days.svg",
+    "campaign": "Mega Electronics Days",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  },
+  {
+    "path": "/media/banners/bazaar-deals-under-499.svg",
+    "campaign": "Bazaar Deals Under ₹499",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  },
+  {
+    "path": "/media/banners/karigar-local-makers.svg",
+    "campaign": "Karigar Local Makers",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  },
+  {
+    "path": "/media/banners/grand-indian-kitchen-appliances-upgrade.svg",
+    "campaign": "Grand Indian Kitchen & Appliances Upgrade",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  },
+  {
+    "path": "/media/banners/deals-under-499-everyday-picks.svg",
+    "campaign": "Deals under ₹499 · Everyday Picks",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  },
+  {
+    "path": "/media/banners/appliances-for-your-indian-home.svg",
+    "campaign": "Appliances for your Indian Home",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  },
+  {
+    "path": "/media/banners/styles-from-cartnest-karigar.svg",
+    "campaign": "Styles from CartNest Karigar",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  },
+  {
+    "path": "/media/banners/up-to-50-off-work-gaming-setup.svg",
+    "campaign": "Up to 50% off · Work & Gaming Setup",
+    "source": "CartNest Studio Generated Banner SVG",
+    "license": "Original Asset"
+  }
+]

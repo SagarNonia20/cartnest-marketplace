@@ -1,0 +1,98 @@
+:root {
+  --sc-navy: #0f172a;
+  --sc-slate: #1e293b;
+  --sc-teal: #007185;
+  --sc-accent: #ff9900;
+  --sc-gold: #ffd814;
+  --sc-bg: #f1f5f9;
+  --sc-card: #ffffff;
+  --sc-border: #cbd5e1;
+  --sc-text: #0f172a;
+  --sc-muted: #475569;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  background: var(--sc-bg);
+  color: var(--sc-text);
+  font-size: 14px;
+}
+a { color: var(--sc-teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, input, select, textarea { font-family: inherit; font-size: inherit; }
+
+.sc-shell {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+.sc-sidebar {
+  background: var(--sc-navy);
+  color: #f8fafc;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sc-nav-link {
+  color: #cbd5e1;
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-size: 13.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sc-nav-link:hover, .sc-nav-link-active {
+  background: var(--sc-slate);
+  color: #ffffff;
+  text-decoration: none;
+}
+.sc-main {
+  padding: 20px;
+  min-width: 0;
+}
+.sc-card {
+  background: var(--sc-card);
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+}
+.sc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+.sc-btn-primary { background: var(--sc-accent); color: #0f172a; }
+.sc-btn-secondary { background: #ffffff; border-color: var(--sc-border); color: #0f172a; }
+.sc-btn-dark { background: var(--sc-navy); color: #ffffff; }
+.sc-grid-kpi {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 12px;
+}
+.sc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.sc-table th, .sc-table td {
+  border-bottom: 1px solid #e2e8f0;
+  padding: 9px 10px;
+  text-align: left;
+}
+.sc-table th { background: #f8fafc; font-weight: 700; }
+
+@media (max-width: 860px) {
+  .sc-shell { grid-template-columns: 1fr; }
+  .sc-sidebar { flex-direction: row; flex-wrap: wrap; }
+}
