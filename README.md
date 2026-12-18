@@ -17,7 +17,7 @@ Buyers and Sellers connect to the **same MySQL products, inventory, and orders**
 | Folder / File | Purpose |
 |---|---|
 | `client/` | React + Vite frontend project (`package.json`, `vite.config.js`, `index.html`). |
-| `client/public/images/` | Local SVG product illustrations (`p1.svg` – `p16.svg`) served by Vite. |
+| `client/public/images/products/` | 50 local real product images (`p01.webp` – `p50.jpg`) served by Vite. |
 | `client/src/api/api.js` | `fetch()` API helpers (`GET`, `POST`, `PUT`, `DELETE`) with JSON parsing and session cookies. |
 | `client/src/components/` | Reusable React components (`Navbar`, `ProductCard`, `CartItem`, `SellerLayout`, `ProtectedRoute`, `StatusMessage`, `Footer`). |
 | `client/src/pages/` | Buyer pages (`HomePage`, `ProductsPage`, `ProductDetailPage`, `CartPage`, `CheckoutPage`, `OrdersPage`, `LoginPage`, `RegisterPage`). |
@@ -25,7 +25,7 @@ Buyers and Sellers connect to the **same MySQL products, inventory, and orders**
 | `client/src/styles/` | Plain external CSS stylesheets (`global.css`, `layout.css`, `storefront.css`, `seller.css`). |
 | `client/src/utils/format.js` | Indian Rupee formatting (`formatINR`), Indian date formatting, categories, and order stages. |
 | `server/` | PHP backend root. |
-| `server/database.sql` | MySQL schema (`users`, `products`, `cart_items`, `orders`, `order_items`) plus 2 sellers, 1 buyer, 14 products across 4 categories, and 1 sample order (`CN-1001`). |
+| `server/database.sql` | MySQL schema (`users`, `products`, `cart_items`, `orders`, `order_items`) plus 2 sellers, 1 buyer, 50 products across 4 categories, and 1 sample order (`CN-1001`). |
 | `server/config/db.php` | MySQLi database connection, PHP session bootstrap, CORS/JSON helpers, and role guards. |
 | `server/api/` | PHP REST endpoints: `auth.php`, `products.php`, `cart.php`, `orders.php`, and `seller.php`. |
 
@@ -54,7 +54,7 @@ Buyers and Sellers connect to the **same MySQL products, inventory, and orders**
 - **Using XAMPP (another Windows PC):**
   1. Open **XAMPP Control Panel** and click **Start** on **Apache** and **MySQL**.
   2. Open **phpMyAdmin** at `http://localhost/phpmyadmin`, click **Import** → **Choose File** → select `server/database.sql` → click **Import**.
-- Confirm `cartnest_db` contains 5 tables (`users`, `products`, `cart_items`, `orders`, `order_items`) with 3 users and 14 products.
+- Confirm `cartnest_db` contains 5 tables (`users`, `products`, `cart_items`, `orders`, `order_items`) with 3 users and 50 products.
 
 ### 3. Install Frontend Packages
 Open PowerShell inside `client/` and run:

@@ -30,7 +30,7 @@ const HomePage = ({ onAddToCart }) => {
     };
   }, []);
 
-  const featuredProducts = products.slice(0, 8);
+  const featuredProducts = products.slice(0, 12);
 
   return (
     <div className="container page-section">

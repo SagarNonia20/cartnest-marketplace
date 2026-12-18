@@ -11,7 +11,7 @@ const EMPTY_FORM = {
   name: '',
   category: 'Electronics',
   description: '',
-  image: '/images/p1.svg',
+  image: '/images/products/p01.webp',
   price: '',
   stock: ''
 };
@@ -234,13 +234,13 @@ const SellerProductsPage = ({ onShowMessage }) => {
               type="text"
               value={form.image}
               onChange={(e) => updateField('image', e.target.value)}
-              placeholder="/images/p1.svg"
+              placeholder="/images/products/p01.webp"
             />
             {fieldErrors.image && <span className="field-error">{fieldErrors.image}</span>}
           </label>
 
           <div className="image-preview-box">
-            <img src={form.image || '/images/p1.svg'} alt="Preview" />
+            <img src={form.image || '/images/products/p01.webp'} alt="Preview" />
             <span className="muted-text">Live image preview</span>
           </div>
 

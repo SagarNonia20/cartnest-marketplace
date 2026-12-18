@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
-  <rect width="320" height="320" rx="18" fill="#eff6ff"/>
-  <circle cx="160" cy="140" r="96" fill="#1d4ed8" opacity="0.10"/>
-  <path d="M78 165 C95 165 118 126 142 126 L168 144 C192 148 232 148 242 168 L242 186 L78 186 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="3"/><rect x="74" y="182" width="172" height="14" rx="7" fill="#f8fafc" stroke="#1e3a8a" stroke-width="2"/>
-  <text x="160" y="266" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Running Shoes</text>
-  <text x="160" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#1d4ed8">CartNest Product</text>
-</svg>

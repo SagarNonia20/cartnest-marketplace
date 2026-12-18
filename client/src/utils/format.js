@@ -11,22 +11,24 @@ export const CATEGORIES = [
 ];
 
 export const PRODUCT_IMAGE_OPTIONS = [
-  { label: 'Smartphone', value: '/images/p1.svg' },
-  { label: 'Earbuds', value: '/images/p2.svg' },
-  { label: 'Headphones', value: '/images/p3.svg' },
-  { label: 'Laptop Sleeve & Mat', value: '/images/p4.svg' },
-  { label: 'Smartwatch', value: '/images/p5.svg' },
-  { label: 'Power Bank', value: '/images/p6.svg' },
-  { label: 'Linen Kurta', value: '/images/p7.svg' },
-  { label: 'Running Shoes', value: '/images/p8.svg' },
-  { label: 'Track Pants', value: '/images/p9.svg' },
-  { label: 'Mixer Grinder', value: '/images/p10.svg' },
-  { label: 'Cast Iron Kadai', value: '/images/p11.svg' },
-  { label: 'Copper Water Bottle', value: '/images/p12.svg' },
-  { label: 'Kitchen Pantry', value: '/images/p13.svg' },
-  { label: 'Filter Coffee', value: '/images/p14.svg' },
-  { label: 'Tech Book', value: '/images/p15.svg' },
-  { label: 'Study Notebook', value: '/images/p16.svg' }
+  { label: 'Smartphone (iPhone 13 Pro)', value: '/images/products/p01.webp' },
+  { label: 'Wireless Headphones (AirPods Max)', value: '/images/products/p02.webp' },
+  { label: 'Smartwatch (Apple Watch)', value: '/images/products/p04.webp' },
+  { label: 'Laptop (MacBook Pro 14)', value: '/images/products/p05.webp' },
+  { label: 'Smart Speaker (Echo Plus)', value: '/images/products/p08.webp' },
+  { label: 'Tablet (iPad mini)', value: '/images/products/p09.webp' },
+  { label: 'Wireless Earbuds (AirPods)', value: '/images/products/p14.webp' },
+  { label: 'Cotton Check Shirt', value: '/images/products/p16.webp' },
+  { label: 'Sneakers (Air Jordan 1)', value: '/images/products/p20.webp' },
+  { label: 'Leather Analog Watch', value: '/images/products/p23.webp' },
+  { label: 'Women Tote Handbag', value: '/images/products/p25.webp' },
+  { label: 'Wayfarer Sunglasses', value: '/images/products/p28.webp' },
+  { label: 'Countertop Blender', value: '/images/products/p29.webp' },
+  { label: 'Carbon Steel Wok', value: '/images/products/p30.webp' },
+  { label: 'Microwave Oven', value: '/images/products/p32.webp' },
+  { label: 'Table Lamp', value: '/images/products/p40.webp' },
+  { label: 'Programming Book (Clean Code)', value: '/images/products/p41.jpg' },
+  { label: 'Web Dev Book (Learning React)', value: '/images/products/p43.jpg' }
 ];
 
 export const ORDER_STAGES = ['Placed', 'Packed', 'Shipped', 'Delivered'];
