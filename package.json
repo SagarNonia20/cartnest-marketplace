@@ -1,38 +1,11 @@
 {
-  "name": "cartnest-marketplace",
+  "name": "cartnest-bca-sem5",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
-  "workspaces": [
-    "packages/*",
-    "apps/*"
-  ],
   "scripts": {
-    "dev": "node scripts/start-local.mjs",
-    "dev:api": "npm --workspace=@cartnest/api run dev",
-    "dev:buyer": "npm --workspace=@cartnest/buyer run dev",
-    "dev:seller": "npm --workspace=@cartnest/seller run dev",
-    "dev:admin": "npm --workspace=@cartnest/admin run dev",
-    "build": "npm --workspace=@cartnest/buyer run build && npm --workspace=@cartnest/seller run build && npm --workspace=@cartnest/admin run build",
-    "lint": "eslint packages apps/api/src apps/buyer/src apps/seller/src apps/admin/src",
-    "test": "vitest run",
-    "test:unit": "vitest run packages/shared apps/buyer apps/seller apps/admin",
-    "test:api": "npm --workspace=@cartnest/api run test",
-    "test:e2e": "node scripts/start-local.mjs --e2e",
-    "db:generate": "npm --workspace=@cartnest/api run db:generate",
-    "db:migrate": "npm --workspace=@cartnest/api run db:migrate",
-    "db:migrate:deploy": "npm --workspace=@cartnest/api run db:migrate:deploy",
-    "db:seed": "npm --workspace=@cartnest/api run db:seed",
-    "db:reset": "npm --workspace=@cartnest/api run db:reset"
-  },
-  "devDependencies": {
-    "@eslint/js": "^9.22.0",
-    "@playwright/test": "^1.51.1",
-    "concurrently": "^9.1.2",
-    "eslint": "^9.22.0",
-    "eslint-plugin-react": "^7.37.4",
-    "eslint-plugin-react-hooks": "^5.2.0",
-    "globals": "^16.0.0",
-    "vitest": "^3.0.9"
+    "install:client": "npm --prefix client install",
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "preview": "npm --prefix client run preview"
   }
 }

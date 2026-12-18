@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <rect width="320" height="320" rx="18" fill="#fef9c3"/>
+  <circle cx="160" cy="140" r="96" fill="#b45309" opacity="0.10"/>
+  <rect x="108" y="148" width="104" height="64" rx="12" fill="#d97706"/><rect x="122" y="82" width="76" height="66" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="3"/><rect x="118" y="72" width="84" height="12" rx="5" fill="#92400e"/><circle cx="160" cy="180" r="10" fill="#fef3c7"/>
+  <text x="160" y="266" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Mixer Grinder</text>
+  <text x="160" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#b45309">CartNest Product</text>
+</svg>

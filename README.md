@@ -1,121 +1,124 @@
-# CartNest — Indian Multi-Vendor Marketplace
+# CartNest — Indian Multi-Seller E-Commerce Store
 
-**CartNest** is a full-stack multi-vendor e-commerce marketplace built for India using **React JS (JSX + Vite)**, **CSS Modules**, **TanStack Query**, **React Hook Form + Zod**, **Recharts**, **Node.js / Express**, **PostgreSQL 16**, and **Prisma**.
+**CartNest** is a full-stack Indian multi-seller e-commerce store built with **React JS**, **React Router**, **Vite**, **PHP (MySQLi)**, and **MySQL**.
 
-> **Note on existing repository files:** The original `client/` and `server/` directories (the Phase 01 ShopSphere scaffold) are preserved untouched at the root. All CartNest workspaces reside under `packages/` and `apps/`.
+- **Frontend:** React JS, JavaScript, JSX, HTML, plain CSS, React Router, Vite, and npm
+- **Backend:** PHP with MySQLi (prepared statements, PHP sessions, `password_hash()` / `password_verify()`, MySQL transactions)
+- **Database:** MySQL (`cartnest_db`)
+- **Communication:** `fetch()`, HTTP methods (`GET`, `POST`, `PUT`, `DELETE`), and JSON
+- **Payment Mode:** Cash on Delivery (COD) for complete local checkout and order tracking
 
----
-
-## Portals & Local URLs
-
-| Portal | URL | Description |
-|---|---|---|
-| **Buyer Storefront** | `http://localhost:5173` | Storefront, search, filters, PDP, cart, checkout, orders, wishlist, services |
-| **Seller Central** | `http://localhost:5174` | Merchant landing, KYC onboarding, catalogue/CSV, inventory, orders, settlements |
-| **Admin Console** | `http://localhost:5175` | Restricted KYC verification, catalogue recalls, disputes, PIN zones, audit logs |
-| **REST API v1 & Docs** | `http://localhost:4100/api/v1/docs` | Shared backend API, Swagger/OpenAPI JSON & HTML docs, static studio media |
+Buyers and Sellers connect to the **same MySQL products, inventory, and orders** through separate interfaces.
 
 ---
 
-## Demo Accounts (Seeded)
+## Project Folder Structure
 
-| Role | Email | Password | Portal |
-|---|---|---|---|
-| **Buyer** (CartNest Plus + ₹500 Credit) | `buyer@cartnest.in` | `Buyer@123` | `http://localhost:5173/login` |
-| **Second Buyer** | `buyer2@cartnest.in` | `Buyer@123` | `http://localhost:5173/login` |
-| **Seller 1** (Dakshin Tech Retail) | `seller1@cartnest.in` | `Seller@123` | `http://localhost:5174/login` |
-| **Seller 2** (Sahyadri Electronics) | `seller2@cartnest.in` | `Seller@123` | `http://localhost:5174/login` |
-| **Admin** | `admin@cartnest.in` | `Admin@123` | `http://localhost:5175/login` |
-
-- **Promo Coupons:** `SAVE10` (10% off ≥ ₹500), `WELCOME200` (₹200 off ≥ ₹1,499), `EXPIRED50` (expired test coupon)
-- **Gift Card:** `CNGIFT1000` (₹1,000 store credit)
-- **Dev OTP & Email Inbox:** `http://localhost:5173/dev/inbox`
+| Folder / File | Purpose |
+|---|---|
+| `client/` | React + Vite frontend project (`package.json`, `vite.config.js`, `index.html`). |
+| `client/public/images/` | Local SVG product illustrations (`p1.svg` – `p16.svg`) served by Vite. |
+| `client/src/api/api.js` | `fetch()` API helpers (`GET`, `POST`, `PUT`, `DELETE`) with JSON parsing and session cookies. |
+| `client/src/components/` | Reusable React components (`Navbar`, `ProductCard`, `CartItem`, `SellerLayout`, `ProtectedRoute`, `StatusMessage`, `Footer`). |
+| `client/src/pages/` | Buyer pages (`HomePage`, `ProductsPage`, `ProductDetailPage`, `CartPage`, `CheckoutPage`, `OrdersPage`, `LoginPage`, `RegisterPage`). |
+| `client/src/pages/seller/` | Nested Seller Portal pages (`SellerDashboardPage`, `SellerProductsPage`, `SellerOrdersPage`). |
+| `client/src/styles/` | Plain external CSS stylesheets (`global.css`, `layout.css`, `storefront.css`, `seller.css`). |
+| `client/src/utils/format.js` | Indian Rupee formatting (`formatINR`), Indian date formatting, categories, and order stages. |
+| `server/` | PHP backend root. |
+| `server/database.sql` | MySQL schema (`users`, `products`, `cart_items`, `orders`, `order_items`) plus 2 sellers, 1 buyer, 14 products across 4 categories, and 1 sample order (`CN-1001`). |
+| `server/config/db.php` | MySQLi database connection, PHP session bootstrap, CORS/JSON helpers, and role guards. |
+| `server/api/` | PHP REST endpoints: `auth.php`, `products.php`, `cart.php`, `orders.php`, and `seller.php`. |
 
 ---
 
-## Beginner-Friendly Setup & Run Guide (Windows PowerShell)
+## Windows Setup Instructions (Step-by-Step)
 
-> **Tip for Windows PowerShell:** If `npm` fails with an Execution Policy error on `npm.ps1`, use `npm.cmd` and `npx.cmd` instead (shown below).
+> **PowerShell Tip:** If `npm` is blocked by Windows PowerShell Execution Policy, use `npm.cmd` (shown below).
 
-### 1. Prerequisites
-- **Node.js 20+** (verified with Node v26.13.0)
-- **PostgreSQL 16** (either local PostgreSQL binaries at `C:\Program Files\PostgreSQL\16\bin` or **Docker Desktop** using `docker-compose.yml`)
+### 1. Install Prerequisites
+1. **Node.js (LTS)** — provides `node` and `npm`.
+2. **PHP 8.3 + MySQL 8.4 / MariaDB** — either:
+   - **Standalone on this PC (`winget`):** `PHP.PHP.8.3` (`php` with `mysqli` enabled) and `Oracle.MySQL` 8.4 (`C:\Program Files\MySQL\MySQL Server 8.4\bin`, data directory `C:\Users\sagar\cartnest-mysql`), **or**
+   - **XAMPP for Windows** (`C:\xampp`) — provides **MySQL** and **PHP** (`C:\xampp\php\php.exe`).
 
-### 2. Configure Environment & Install Dependencies
+### 2. Import the MySQL Database (`server/database.sql`)
+- **Using standalone MySQL 8.4 (this PC):**
+  Start MySQL in Terminal 0:
+  ```powershell
+  & "C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe" "--no-defaults" "--basedir=C:\Program Files\MySQL\MySQL Server 8.4" "--datadir=C:\Users\sagar\cartnest-mysql" "--port=3306" "--bind-address=127.0.0.1" "--console"
+  ```
+  Import `server/database.sql` in another terminal:
+  ```powershell
+  Get-Content "D:\Web Dev\Frontend\fullstack project\server\database.sql" -Raw | & "C:\Program Files\MySQL\MySQL Server 8.4\bin\mysql.exe" -h 127.0.0.1 -P 3306 -u root --skip-password
+  ```
+- **Using XAMPP (another Windows PC):**
+  1. Open **XAMPP Control Panel** and click **Start** on **Apache** and **MySQL**.
+  2. Open **phpMyAdmin** at `http://localhost/phpmyadmin`, click **Import** → **Choose File** → select `server/database.sql` → click **Import**.
+- Confirm `cartnest_db` contains 5 tables (`users`, `products`, `cart_items`, `orders`, `order_items`) with 3 users and 14 products.
+
+### 3. Install Frontend Packages
+Open PowerShell inside `client/` and run:
 ```powershell
-Copy-Item .env.example .env
+cd "D:\Web Dev\Frontend\fullstack project\client"
 npm.cmd install
 ```
 
-### 3. Database Migration & Seed (Choose Option A or B)
-
-**Option A — Using Docker Compose PostgreSQL (Port 5433):**
+### 4. Start the PHP Backend Server
+Open **Terminal 1** in the project root folder and run:
 ```powershell
-docker compose up -d
-npx.cmd prisma migrate deploy --schema=apps/api/prisma/schema.prisma
-npm.cmd run db:seed
+cd "D:\Web Dev\Frontend\fullstack project"
+php -S 127.0.0.1:8000 -t server
 ```
+*(If using XAMPP without `php` in PATH, run `& "C:\xampp\php\php.exe" -S 127.0.0.1:8000 -t server`.)*
 
-**Option B — Automatic Local PostgreSQL 16 Cluster (No Docker needed):**
+### 5. Start the React + Vite Frontend Server
+Open **Terminal 2** and run:
 ```powershell
-node scripts/with-pg.mjs "npx.cmd prisma migrate deploy --schema=apps/api/prisma/schema.prisma && node apps/api/prisma/seed.js"
-```
-
-### 4. Single Command Local Startup (All 4 Services + DB)
-```powershell
+cd "D:\Web Dev\Frontend\fullstack project\client"
 npm.cmd run dev
 ```
-This launches PostgreSQL (if using local `.pgdata`), the Express API (`4100`), Buyer Storefront (`5173`), Seller Central (`5174`), and Admin Console (`5175`).
+*(Vite proxies `/api/*` requests automatically to `http://127.0.0.1:8000` so PHP session cookies work cleanly on `localhost`.)*
 
-To reset and re-seed the demo database cleanly:
-```powershell
-node scripts/with-pg.mjs "npm.cmd run db:reset"
-```
+### 6. Local URLs & Demo Login Details
 
----
+| Service | Local URL |
+|---|---|
+| **CartNest Storefront & Seller Portal** | `http://localhost:5178` |
+| **PHP API Backend** | `http://127.0.0.1:8000/api/products.php` |
+| **phpMyAdmin (MySQL)** | `http://localhost/phpmyadmin` |
 
-## Testing & Verification Commands (Windows PowerShell)
+| Account Role | Email | Password | Shop Name |
+|---|---|---|---|
+| **Buyer** | `buyer@cartnest.in` | `Buyer@123` | — |
+| **Seller A** | `seller1@cartnest.in` | `Seller@123` | Dakshin Tech Retail |
+| **Seller B** | `seller2@cartnest.in` | `Seller@123` | Sahyadri Home & Lifestyle |
 
-```powershell
-# 1. ESLint across shared, API, buyer, seller, and admin
-npm.cmd run lint
-
-# 2. Unit & React Testing Library tests (shared math/i18n + Buyer + Seller UI)
-npm.cmd run test:unit
-
-# 3. API integration & concurrency tests against isolated PostgreSQL (cartnest_test_db)
-node scripts/with-pg.mjs "npm.cmd run test:api"
-
-# 4. Full-stack Playwright browser tests (360, 768, 1280, 1440 px + screenshots)
-npm.cmd run test:e2e
-
-# 5. Production Vite builds
-npm.cmd run build
-```
+*(You can also click the quick-fill buttons on `http://localhost:5178/login`.)*
 
 ---
 
-## Walkthrough: Two-Seller Order, Dispatch & Ledger Reconciliation
+## Key Features
 
-1. **Buyer Picks Offers from Two Sellers:**
-   - Open `http://localhost:5173/product/astraphone-nova-5g`. Under **Other Sellers on CartNest**, click **Pick Offer** for **Sahyadri Electronics & Lifestyle** (Seller 2) and click **Add to Cart**.
-   - Open `http://localhost:5173/product/aerobook-pro-14` (offered by **Dakshin Tech Retail**, Seller 1) and click **Add to Cart**.
-2. **Single Checkout Split into Two Shipments:**
-   - Sign in at `http://localhost:5173/login` (`buyer@cartnest.in` / `Buyer@123`).
-   - Proceed to `/checkout`. Notice **Shipment 1** and **Shipment 2** with independent seller ETAs, optional coupon `SAVE10` (deterministically allocated in integer paise), and GST-inclusive summary.
-   - Click **Place your order and pay** and choose **Simulate Payment Success** in the Local Payment Simulator.
-3. **Seller Isolation & Fulfilment:**
-   - Open Seller Central (`http://localhost:5174/login`) as `seller1@cartnest.in` -> **Orders & Fulfilment**: only Dakshin Tech Retail's sub-order appears. Click **Dispatch & Generate Tracking** and **Mark Delivered**.
-   - Sign in as `seller2@cartnest.in` in an incognito window: only Sahyadri Electronics' sub-order appears (cross-seller API access returns `403 Forbidden`).
-4. **Buyer Tracking, GST Invoice & Verified Review:**
-   - On `http://localhost:5173/orders`, inspect shipment tracking updates, download the **GST Invoice** HTML/tax breakdown, and post a **Verified Purchase** review on the delivered product.
-5. **Settlement Ledger:**
-   - In Seller Central -> **Settlements**, view each order line's gross sale, allocated coupon share, 8% commission, and trigger **Simulate Payout**.
+- **Buyer Storefront (`/`, `/products`, `/products/:id`):** Browse products in a responsive grid, search by name, filter by category and price range, sort by price, and view full product details with seller name and live stock.
+- **Persistent Multi-Seller Cart (`/cart`):** Add items from multiple sellers to one cart, adjust quantities or remove items, view line totals and final amount in ₹, and persist cart items across refreshes.
+- **Cash on Delivery Checkout (`/checkout`):** Controlled delivery form with 10-digit Indian mobile and 6-digit PIN code validation, final order summary, and atomic MySQL transaction that deducts stock safely under concurrent requests.
+- **Order Tracking (`/orders`):** Displays the placed order number, prices paid, and per-seller delivery status (`Placed` → `Packed` → `Shipped` → `Delivered`). Historical order details remain intact even if a seller updates a price or removes a product.
+- **Seller Central (`/seller`, `/seller/products`, `/seller/orders`):** Shows live MySQL dashboard totals (active listings, low-stock items, pending orders, delivered sales in ₹), full CRUD on the seller's own listings, and order fulfilment scoped strictly to that seller's items.
 
 ---
 
-## Documentation
-- Feature & Route Coverage Matrix: [`COVERAGE.md`](./COVERAGE.md)
-- Architecture & Live Provider Matrix: [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md)
-- Media Asset Source Manifest: `apps/api/storage/media/manifest.json`
-- REST API Specification: `http://localhost:4100/api/v1/docs`
+## Build Milestones & Verification Checklist
+
+| Milestone | Scope Built | Simple Check |
+|---|---|---|
+| **1. Product Catalogue** | MySQL `products` + `users`, `GET /api/products.php`, `HomePage`, `ProductsPage`, `ProductCard`, `/products/:id` | Open `http://localhost:5178/products`, filter by category `Electronics` and sort `Price: Low to High`, then click a product to verify `/products/:id` displays `₹` price, seller name, and stock. |
+| **2. Seller Inventory** | Nested `/seller` routes, `SellerDashboardPage`, `SellerProductsPage`, `POST`/`PUT`/`DELETE /api/products.php` with ownership check | Log in as `seller1@cartnest.in`, edit a product price in `/seller/products`, then open `/products` as buyer and confirm the new price appears. |
+| **3. Buyer Checkout** | `CartItem`, MySQL-backed `cart.php`, controlled COD `CheckoutPage`, atomic `POST /api/orders.php` transaction | Add items to cart, refresh the page (verify cart stays), enter a valid 6-digit PIN (`700125`), place order, and verify order number appears and cart clears. |
+| **4. Order Fulfilment** | `OrdersPage` per-seller status, `SellerOrdersPage`, `PUT /api/seller.php` (`Placed → Packed → Shipped → Delivered`) | Mark an order `Shipped` in Seller A's portal and verify the buyer's **My Orders** page shows `Shipped` for Seller A's item and `Delivered` updates Seller Dashboard's **Delivered Sales (₹)**. |
+
+### Demo Edge Cases to Verify
+1. **Multi-Seller Single Checkout (`Seller A` + `Seller B`):** Log in as `buyer@cartnest.in`, add **AstraPhone Nova 5G (128GB)** (Seller A) and **IndiWeave Pure Linen Kurta** (Seller B), place a COD order (`700125`), verify both stock counts drop, verify each seller sees only their own item, and mark Seller A's item **Shipped** while Seller B's item stays **Placed**.
+2. **Empty Search:** Search `"nonexistentitem"` in `/products` → shows empty-state card with **Clear Search & Filters** button.
+3. **Invalid PIN Code:** Enter `"01234"` or `"12345"` at checkout → blocked with inline error `"Enter a valid 6-digit Indian PIN code (cannot start with 0)."`.
+4. **Out-of-Stock / Last-Unit Concurrency:** Product #14 (**AeroBook Sleeve & Desk Mat Combo**) starts with `stock = 1`. Two buyers submitting checkout at the same time result in only one `201` order succeeding and the second receiving `409 Conflict` while keeping their cart.
+5. **History Preservation:** Edit a product's price or remove it in `/seller/products`, then check Buyer's **My Orders** — the original product name and price paid remain unchanged.
